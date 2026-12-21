@@ -208,17 +208,6 @@
   .cert-issuer{font-family:"JetBrains Mono",monospace;font-size:.74rem;opacity:.75;margin-bottom:8px;}
   .cert-card p{font-size:.86rem;margin-bottom:0;}
 
-  /* ---------- research ---------- */
-  .research-panel{padding:36px;}
-  .research-meta{font-family:"JetBrains Mono",monospace;font-size:.82rem;opacity:.8;margin-bottom:20px;}
-  .study-table{display:grid;grid-template-columns:150px 1fr;gap:10px 20px;margin:24px 0;font-size:.9rem;}
-  .study-table dt{font-family:"JetBrains Mono",monospace;font-size:.76rem;opacity:.7;}
-  .study-table dd{margin:0;}
-  .hyp{margin-top:22px;}
-  .hyp li{padding:10px 0;border-top:1.5px dashed var(--ink);font-size:.92rem;}
-  .hyp li:first-child{border-top:none;}
-  .hyp b{color:var(--maroon);}
-
   /* ---------- leadership ---------- */
   .lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
   .lead-card{padding:18px;}
@@ -280,7 +269,6 @@
       <a href="#work">Notables</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
-      <a href="#research">Research</a>
       <a href="#certs">Certs</a>
       <a href="#leadership">Leadership</a>
       <a href="#dance">Dance</a>
@@ -314,7 +302,6 @@
   <div class="wrap">
     <a class="btn" href="#work">Notables</a>
     <a class="btn" href="#experience">Experience</a>
-    <a class="btn" href="#research">Research</a>
     <a class="btn" href="#dance">Dance</a>
     <a class="btn" href="#contact">Contact</a>
   </div>
@@ -324,7 +311,7 @@
   <div class="wrap grid">
     <div class="stat-box"><div class="num">22M+</div><div class="lbl mono">flight records processed</div></div>
     <div class="stat-box"><div class="num">42M+</div><div class="lbl mono">eCommerce events analysed</div></div>
-    <div class="stat-box"><div class="num">9</div><div class="lbl mono">projects shipped</div></div>
+    <div class="stat-box"><div class="num">11</div><div class="lbl mono">projects shipped</div></div>
     <div class="stat-box"><div class="num">7</div><div class="lbl mono">years of riyaaz</div></div>
     <div class="stat-box"><div class="num">&infin;</div><div class="lbl mono">cups of chai</div></div>
   </div>
@@ -333,7 +320,7 @@
 <section class="about" id="about">
   <div class="wrap">
     <div class="quote">
-      <blockquote>Find the story inside the numbers, then tell it clearly.</blockquote>
+      <blockquote>Stuck between numbers and narration.</blockquote>
     </div>
     <div class="body">
       <p>I'm pursuing an M.Sc. in Data Science at DA-IICT after earning a bachelor's degree in Statistics from MS University, Baroda.</p>
@@ -349,6 +336,19 @@
     <p class="section-sub">A selection of projects exploring large datasets, predictive forecasting, machine learning pipelines, and behavioural analytics.</p>
 
     <div class="work-grid">
+
+      <div class="card proj-card">
+        <div class="proj-chrome"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="fname">retainx.sql</span></div>
+        <div class="proj-body">
+          <h3>RetainX</h3>
+          <p>A customer intelligence layer for a D2C retailer, built on dbt and Postgres: churn, CLV, a health score, personas, and a product ranking that doesn't fall for products with a single buyer. Comes with a semantic layer an AI agent can query without raw SQL access. Also the project where the data turned out not to identify price elasticity, which the README says out loud.</p>
+          <div class="proj-stat">Red-band customers churn 3.1&times; as often as Green</div>
+          <div class="proj-tags">
+            <span class="chip">dbt</span><span class="chip">PostgreSQL</span><span class="chip">XGBoost</span><span class="chip">MCP</span>
+          </div>
+          <a class="btn" href="https://github.com/nikitasharma1203/retainx" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
 
       <div class="card proj-card">
         <div class="proj-chrome"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="fname">retailiq.sql</span></div>
@@ -462,6 +462,18 @@
         </div>
       </div>
 
+      <div class="card proj-card" id="digibehavior">
+        <div class="proj-chrome"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="fname">digibehavior.py</span></div>
+        <div class="proj-body">
+          <h3>DigiBehavior</h3>
+          <p>A seven-stage pipeline for student screen-time logs that records how each dataset was actually measured, then refuses any calculation the data can't support. Tested on 81 students across three datasets, where clusters that looked perfectly stable fell apart as soon as students were resampled. Written up as a journal manuscript with Srishti Lamba, supervised by Prof. Bhaskar Chaudhury.</p>
+          <div class="proj-stat">81 students &middot; 16,361 participant-days</div>
+          <div class="proj-tags">
+            <span class="chip">Python</span><span class="chip">Multilevel Models</span><span class="chip">Clustering</span>
+          </div>
+        </div>
+      </div>
+
       <div class="card proj-card">
         <div class="proj-chrome"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="fname">world_in_numbers.twbx</span></div>
         <div class="proj-body">
@@ -529,7 +541,7 @@
         </div>
         <div class="exp-date">May 2026 &ndash; Present</div>
       </div>
-      <p style="margin-top:10px;">A 3-wave longitudinal study on digital consumption and academic performance, using device logs instead of self-reported screen time &mdash; because self-report turns out to be a pretty bad way to measure screen time. Full detail in <a href="#research" style="text-decoration:underline;">Research</a>.</p>
+      <p style="margin-top:10px;">A longitudinal study on digital consumption and academic performance, using device logs instead of self-reported screen time &mdash; because self-report turns out to be a pretty bad way to measure screen time. The pipeline behind it is <a href="#digibehavior" style="text-decoration:underline;">DigiBehavior</a>.</p>
     </div>
   </div>
 </section>
@@ -634,40 +646,6 @@
         <h3>Tally Certification</h3>
         <div class="cert-issuer">Maharaja Sayajirao University</div>
         <p>60-hour course: company and stock data, vouchers, ledgers, financial statements, bank reconciliation.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="research">
-  <div class="wrap">
-    <h2 class="section-title">Research</h2>
-    <p class="section-sub">Ongoing &middot; DA-IICT &middot; 2026</p>
-
-    <div class="card research-panel">
-      <h3 style="font-size:1.5rem;margin-bottom:8px;">Digital Consumption &amp; Academic Performance</h3>
-      <div class="research-meta">with Srishti Lamba &middot; supervised by Prof. Bhaskar Chaudhury</div>
-      <p>A longitudinal study examining screen-time reporting behaviour and academic performance among university students. What interests me most is not whether people use their phones more than they should, but whether we can even measure that behaviour accurately in the first place.</p>
-      <p>Most existing studies treat &ldquo;screen time&rdquo; as a single number. We disaggregate it by app category &mdash; social media, education, communication, entertainment &mdash; using objective device-exported logs rather than self-report, and formally test whether the relationship between digital consumption and academic performance is bidirectional.</p>
-
-      <dl class="study-table">
-        <dt>Design</dt><dd>3-wave longitudinal &middot; 14 weeks</dd>
-        <dt>Sample</dt><dd>n = 30&ndash;35 &middot; DA-IICT students</dd>
-        <dt>Device data</dt><dd>StayFree exports &mdash; usage time, sessions, unlocks</dd>
-        <dt>Classification</dt><dd>Play Store metadata &middot; TLD suffix rules &middot; Cohen's &kappa;</dd>
-        <dt>Scales</dt><dd>BSMAS &middot; PHQ-4 &middot; KSS &middot; AMS</dd>
-        <dt>Models</dt><dd>Mixed-effects &middot; cross-lagged SEM &middot; latent growth &middot; logistic/Lasso/RF</dd>
-        <dt>Tools</dt><dd>Python &middot; R (lme4, lavaan)</dd>
-        <dt>Status</dt><dd>Ongoing</dd>
-      </dl>
-
-      <div class="hyp">
-        <h3 style="font-size:1rem;margin-bottom:4px;">Key hypotheses</h3>
-        <ul>
-          <li><b>H9</b> &mdash; Wave-1 passive consumption predicts Wave-3 GPA independently of Wave-1 GPA.</li>
-          <li><b>H10</b> &mdash; Declining GPA predicts increased passive use (the avoidance hypothesis).</li>
-          <li><b>H11</b> &mdash; The relationship is bidirectional: both paths are significant simultaneously.</li>
-        </ul>
       </div>
     </div>
   </div>
